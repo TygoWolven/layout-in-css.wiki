@@ -1,3 +1,5 @@
+## Toelichtingen Layouts
+
 Hier ga ik kort toelichten hoe ik elke layout heb gemaakt.
 
 Bij de eerste en de tweede layout heb ik gebruik gemaakt van grid-template-columns en grid-template-rows. Hiermee heb ik de breedte van de elementen bepaalt. Voor de header en de footer wil je dat ze de hele pagina opnemen qua breedte. Hiervoor gebruikte ik grid-column: 1/-1;. Dit vertelt het element dat het de gehele breedte mag opvullen.
