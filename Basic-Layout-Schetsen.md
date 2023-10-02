@@ -1,4 +1,8 @@
+Hier ga ik kort toelichten hoe ik elke layout heb gemaakt.
+
 ## Layout 1 t/m 6
+
+Bij de eerste layout heb ik gebruik gemaakt van grid-template-columns en grid-template rows. Hiermee heb ik de breedte van de gele main, en de roze nav bepaalt. Voor de header en de footer wil je dat ze de hele pagina opnemen qua breedte. Hiervoor gebruikte ik grid-column: 1/-1;. Dit vertelt het element dat het de gehele breedte mag opvullen.
 
 ![20231002_113337](https://github.com/TygoWolven/layout-in-css/assets/144010858/b34b8006-cb3e-492a-870a-704233835c5e)
 
