@@ -6,6 +6,8 @@ Bij de eerste en de tweede layout heb ik gebruik gemaakt van grid-template-colum
 
 Vanaf layout 3 ging ik de grid-areas gebruiken. Op deze manier kan je elke sectie z'n eigen plek op het scherm geven. Naast de grid-areas heb ik verder nog gebruik gemaakt van de grid-template-columns en de grid-template-rows om de breedte van elke sectie te bepalen.
 
+Bij elke layout werd er nog gebruik gemaakt van witruimtes tussen de secties. Dit heb ik gedaan door de grid een gap te geven.
+
 ![20231002_113337](https://github.com/TygoWolven/layout-in-css/assets/144010858/b34b8006-cb3e-492a-870a-704233835c5e)
 
 ## Layout 7 t/m 9
