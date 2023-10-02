@@ -4,7 +4,7 @@ Bij de eerste en de tweede layout heb ik gebruik gemaakt van grid-template-colum
 
 Vanaf layout 3 ging ik de grid-areas gebruiken. Op deze manier kan je elke sectie z'n eigen plek op het scherm geven. Naast de grid-areas heb ik verder nog gebruik gemaakt van de grid-template-columns en de grid-template-rows om de breedte van elke sectie te bepalen.
 
-Bij elke layout werd er nog gebruik gemaakt van witruimtes tussen de secties. Dit heb ik gedaan door de grid een gap te geven.
+Bij elke layout werd er nog gebruik gemaakt van witruimtes tussen de secties. Dit heb ik gedaan door de grid een gap van 0.5em te geven.
 
 ## Layout 1 t/m 6
 
